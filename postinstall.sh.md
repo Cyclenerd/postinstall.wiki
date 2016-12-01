@@ -43,33 +43,33 @@ If you now run `postinstall.sh` as root the following locations are tested:
 
 Package list:
 
-* /base/packages.list
-* /base/__myserver.domain.local__/packages.list
-* /base/__server__/packages.list
-* /base/__REDHAT__/packages.list
-* /base/__REDHAT__/__server__/packages.list
+* https://raw.githubusercontent.com/Cyclenerd/postinstall/master/base/packages.list
+* https://raw.githubusercontent.com/Cyclenerd/postinstall/master/base/myserver.domain.local/packages.list
+* https://raw.githubusercontent.com/Cyclenerd/postinstall/master/base/server/packages.list
+* https://raw.githubusercontent.com/Cyclenerd/postinstall/master/base/REDHAT/packages.list
+* https://raw.githubusercontent.com/Cyclenerd/postinstall/master/base/REDHAT/server/packages.list
 
 Before script:
 
-* /base/before.sh
-* /base/myserver.domain.local/before.sh
-* /base/server/before.sh
-* /base/REDHAT/before.sh
-* /base/REDHAT/server/before.sh
+* [...]/base/before.sh
+* [...]/base/myserver.domain.local/before.sh
+* [...]/base/server/before.sh
+* [...]/base/REDHAT/before.sh
+* [...]/base/REDHAT/server/before.sh
 
 After script:
 
-* /base/after.sh
-* /base/myserver.domain.local/after.sh
-* /base/server/after.sh
-* /base/REDHAT/after.sh
-* /base/REDHAT/server/after.sh
+* [...]/base/after.sh
+* [...]/base/myserver.domain.local/after.sh
+* [...]/base/server/after.sh
+* [...]/base/REDHAT/after.sh
+* [...]/base/REDHAT/server/after.sh
 
 When the generation has been completed, everything is started in the following order:
 
-* Run before script
-* Install packages
-* Run after script
+1. Run before script
+2. Install packages
+3. Run after script
 
 In our example this would be:
 
