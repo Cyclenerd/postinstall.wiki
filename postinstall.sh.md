@@ -42,12 +42,17 @@ Example:
 # Create BASE
 mkdir install
 cd install
+# Create list of packages for all OPERATING_SYSTEMs and TYPEs
 vi packages.list
+
 # Create TYPE
 mkdir server
+# Create before.sh for all OPERATING_SYSTEMs and only TYPE server
+vi before.sh
+
 # Create OPERATING_SYSTEM
 mkdir DEBIAN
-# Create after.sh script for DEBIAN and type server
+# Create after.sh script only for DEBIAN and only TYPE server
 cd DEBIAN
 mkdir server
 cd server
