@@ -36,7 +36,26 @@ To generate the package lists and scripts, `postinstall.sh` looks at a number of
 * BASE/OPERATING_SYSTEM
 * BASE/OPERATING_SYSTEM/TYPE
 
-Check out this repository to understand it better.
+Example:
+
+```
+# Create BASE
+mkdir install
+cd install
+vi packages.list
+# Create TYPE
+mkdir server
+# Create OPERATING_SYSTEM
+mkdir DEBIAN
+# Create after.sh script for DEBIAN and type server
+cd DEBIAN
+mkdir server
+cd server
+vi after.sh
+```
+
+Check out this [repository](https://github.com/Cyclenerd/postinstall/tree/master/base) to understand it better.
+It can become quite complex.
 
 ### Example
 
@@ -45,7 +64,7 @@ So your operating system (`OPERATING_SYSTEM`) would be `REDHAT`.
 
 The default type of installation (`TYPE`) is `server`.
 
-If you now run `postinstall.sh` as root the following locations are tested:
+If you now run `postinstall.sh` as root the following locations are tested by default:
 
 Package list:
 
