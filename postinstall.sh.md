@@ -13,12 +13,18 @@ In addition the following variables are determined. These can also be used for l
 
 ## Usage
 
-	Usage: postinstall [-t <TYPE>] [-b <BASE>] [-h]:
-		[-t <TYPE>] sets the type of installation
-		[-b <BASE>] sets the base url or dir
-		[-h]        displays help
+```
+Usage: postinstall.sh [-t <TYPE>] [-b <BASE>] [-h]:
+        [-t <TYPE>]      sets the type of installation (default: server)
+        [-b <BASE>]      sets the base url or dir (default: https://raw.githubusercontent.com/Cyclenerd/postinstall/master/base)
+        [-h]             displays help (this message)
+```
 
-Example: `postinstall.sh` or `postinstall.sh -t workstation`
+Examples:
+
+* Default: `postinstall.sh`
+* Other type: `postinstall.sh -t workstation`
+* Custum base dir: `postinstall.sh -b /tmp/install`
 
 ## Generation
 
